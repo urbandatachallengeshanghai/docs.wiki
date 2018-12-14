@@ -17,3 +17,9 @@ https://rapidminer.com/get-started/
 https://www.anaconda.com/download
 
 * Anaconda 5.3.1, Python 3.7, 64-Bit Graphical Installer (634 MB)
+
+## SQLITE3
+
+Convert to CSV
+
+`sqlite3 -header -csv database.db "select * from some_table;" > some_table.csv`
