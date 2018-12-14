@@ -8,15 +8,11 @@
 * Trello
   * https://trello.com/b/fESqj9rP/us01-introduction-to-data-science-and-machine-learning
 
-## Rapid Miner
+## Tools
 
-https://rapidminer.com/get-started/
-
-## Anaconda install
-
-https://www.anaconda.com/download
-
-* Anaconda 5.3.1, Python 3.7, 64-Bit Graphical Installer (634 MB)
+* **Rapid Miner**: https://rapidminer.com/get-started/
+* **Anaconda**: https://www.anaconda.com/download (Anaconda 5.3.1, Python 3.7, 64-Bit Graphical Installer (634 MB))
+* **Orange**: https://orange.biolab.si/download/macos
 
 ## SQLITE3
 
