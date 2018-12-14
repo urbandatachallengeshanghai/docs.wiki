@@ -8,6 +8,10 @@
 * Trello
   * https://trello.com/b/fESqj9rP/us01-introduction-to-data-science-and-machine-learning
 
+## Rapid Miner
+
+https://rapidminer.com/get-started/
+
 ## Anaconda install
 
 https://www.anaconda.com/download
