@@ -1,6 +1,12 @@
-Welcome to the docs wiki!
+# Urban Data Challenge Wiki
 
-# Urban Data Challenge
+## Links
+
+* Website: http://urbandatachallenge.com
+* Google Drive
+  * https://drive.google.com/drive/u/0/folders/1q7-OdsLp6uAO3X3t0eOsRQqAoqNbeF8p
+* Trello
+  * https://trello.com/b/fESqj9rP/us01-introduction-to-data-science-and-machine-learning
 
 ## Anaconda install
 
